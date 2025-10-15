@@ -1,0 +1,45 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+/db.sqlite3
+.env
+venv/
+.env.local
+
+# Django collected/static/media
+static/
+staticfiles/
+media/
+
+# Logs
+*.log
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.eslintcache
+
+# Local env files
+frontend/.env
+frontend/.env.local
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# Build caches
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Coverage
+.coverage
+htmlcov/
+
